@@ -171,4 +171,4 @@ Craftie is young and being built actively.
 
 ## License
 
-[MIT](LICENSE): use it, change it, share it, with credit.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE): use it, change it, share it, with credit, unless you are an Excluded Party under Section 2 of the license.

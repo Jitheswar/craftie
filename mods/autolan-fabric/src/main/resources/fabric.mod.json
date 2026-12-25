@@ -5,7 +5,7 @@
 	"name": "Craftie Auto LAN",
 	"description": "Opens every singleplayer world to LAN (Online Mode off) as soon as it loads, so the Craftie AI helper can join without clicks. Turn off in config/craftie-autolan.properties.",
 	"authors": ["Craftie"],
-	"license": "MIT",
+	"license": "LicenseRef-MITNC-1.0",
 	"icon": "assets/craftie_autolan/icon.png",
 	"environment": "client",
 	"entrypoints": {

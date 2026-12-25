@@ -5,7 +5,7 @@
 	"name": "Craftie Auto LAN",
 	"description": "The in-game side of the Craftie AI helper, all on your own PC. Opens every singleplayer world to LAN (Online Mode off) so Craftie joins without clicks, shows what Craftie is doing, adds an order key (G) and the /craftie command, and gives Craftie its skin. Settings: config/craftie-autolan.properties.",
 	"authors": ["Craftie"],
-	"license": "MIT",
+	"license": "LicenseRef-MITNC-1.0",
 	"icon": "assets/craftie_autolan/icon.png",
 	"environment": "client",
 	"entrypoints": {
